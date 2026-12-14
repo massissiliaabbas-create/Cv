@@ -1,0 +1,144 @@
+*{
+ margin: 0;
+ padding: 0;   
+}
+body{
+    margin: auto;
+    width: 50% 
+}
+.mg-top{
+    margin-top: 15px;
+}
+.bg-bleu{
+    background-color: blue;  
+}
+ul{
+    margin: 15px 10px 15px 47px;
+}
+h1{
+    color: white;
+    font-size: 32px;
+}
+img{
+    width: 50%;
+    min-width: 200px;
+}
+p{
+    color:black;
+}
+.white{
+    color:white
+}
+h3{
+    color: blue;
+}
+h4{
+    color: blue;
+}
+
+span{
+    color: orange;
+}
+.blanc{
+    color: white;
+}
+
+.container{
+    text-align: center;
+}
+.trait{
+    border-bottom-color:grey;
+    border-bottom-style: solid;
+}
+.étoile{
+    border-bottom-color:grey;
+    border-bottom-style: solid;
+}
+.lineaire{
+    border-bottom-color: grey;
+    border-bottom-style: solid;
+}
+.encadrer-un-contenu{
+    border-style: solid;
+    border-color: blue;
+    padding-top: 7%;
+    padding-left: 4%;
+    width: 80%;
+    margin: 35px;
+    margin-top: 5%;
+    padding-bottom: 7%;
+
+}
+.color-green{
+    color:green;
+}
+.big-bleu{
+    color:blue;
+  
+}
+.big-orange{
+    color: orange;
+}
+.big-blue-orange{
+    color:orange;
+}
+section{
+    margin-left: 2%;
+    
+}
+p{
+    max-width: 771px;
+}
+strong {
+    padding-top: 200px;
+}
+
+.red{
+    margin-top: 100px; 
+}
+.height{
+    height: 50px;
+}
+.mg-bottom{
+    margin: 20px 20px;
+}
+
+.center-items{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 2%;
+   
+}
+#hamburger-logo{
+    width: 5px;
+    height: 50px;
+    text-align: center;
+    margin: 20px;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+   
+}
+.list{
+     flex-direction: column;
+     text-align: center;
+     display: flex;
+     
+}
+.actif{
+    display: block;
+}
+a{
+    text-decoration: none; 
+}
+
+.macaron{
+    text-decoration: underline;
+}
+.fermer{
+    display: none; 
+}
